@@ -1,0 +1,26 @@
+@font-face {
+  font-family: "Helvetica Neue";
+  font-weight: 400;
+
+  src: url("../fonts/helvetica-neue/HelveticaNeueRoman.otf")
+    format("opentype");
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Helvetica Neue";
+  font-weight: 500;
+
+  src: url("../fonts/helvetica-neue/HelveticaNeueMedium.otf")
+    format("opentype");
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Helvetica Neue";
+  font-weight: 500;
+
+  src: url("../fonts/helvetica-neue/HelveticaNeueMediumItalic.otf")
+    format("opentype");
+  font-style: italic;
+}
