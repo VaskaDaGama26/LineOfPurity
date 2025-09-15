@@ -1,0 +1,9 @@
+# Local by Flywheel / LocalWP
+app/logs/
+app/sql/
+conf/
+mysql/
+*.local
+
+# macOS
+.DS_Store
